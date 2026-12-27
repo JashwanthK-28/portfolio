@@ -3,8 +3,13 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  scroll-behavior: smooth;
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
 }
 
 @layer base {
@@ -16,7 +21,23 @@ html {
 
   body {
     @apply bg-paper text-ink font-sans antialiased;
-    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    html,
+    body,
+    a,
+    button,
+    [role="button"] {
+      cursor: none !important;
+    }
+
+    input,
+    textarea,
+    select {
+      cursor: text !important;
+    }
   }
 
   ::selection {

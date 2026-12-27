@@ -1,7 +1,8 @@
 import profileImg from "../assets/profile.jpeg";
 import { FiArrowRight, FiTerminal } from "react-icons/fi";
 import TiltCard from "../components/TiltCard";
-import DecryptedText from "../components/DecryptedText";
+import FoldText from "../components/FoldText";
+import DitherVeil from "../components/DitherVeil";
 
 export default function Home() {
   return (
@@ -23,26 +24,44 @@ export default function Home() {
             </div>
 
             <h1 className="text-5xl sm:text-6xl md:text-7xl font-display tracking-tight leading-[0.95] text-black uppercase">
-              <DecryptedText
+              <FoldText
                 text="HEY THERE,"
-                animateOn="inViewHover"
-                speed={50}
-                maxIterations={10}
+                splitBy="char"
+                hinge="top"
+                foldStyle="paper"
+                trigger="mount"
+                duration={0.65}
+                stagger={0.04}
+                hoverRefold={true}
+                fontSize="inherit"
+                fontWeight="inherit"
               />
               <br />
-              <DecryptedText
+              <FoldText
                 text="I'M "
-                animateOn="inViewHover"
-                speed={50}
-                maxIterations={10}
+                splitBy="char"
+                hinge="top"
+                foldStyle="paper"
+                trigger="mount"
+                duration={0.6}
+                stagger={0.04}
+                hoverRefold={true}
+                fontSize="inherit"
+                fontWeight="inherit"
               />
               <span className="inline-block bg-accent px-3 py-1 mt-2 border-[3px] border-black shadow-nb">
-                <DecryptedText
+                <FoldText
                   text="JASHWANTH KUMAR"
-                  animateOn="inViewHover"
-                  speed={60}
-                  maxIterations={10}
-                  revealDirection="center"
+                  splitBy="char"
+                  hinge="top"
+                  foldStyle="paper"
+                  trigger="mount"
+                  duration={0.7}
+                  stagger={0.035}
+                  staggerFrom="center"
+                  hoverRefold={true}
+                  fontSize="inherit"
+                  fontWeight="inherit"
                 />
               </span>
             </h1>
@@ -59,9 +78,7 @@ export default function Home() {
               <a href="#projects" className="btn-primary">
                 View Projects <FiArrowRight size={18} />
               </a>
-              <a href="#contact" className="btn-outline">
-                Hire Me
-              </a>
+              
             </div>
           </div>
 
@@ -92,47 +109,47 @@ export default function Home() {
                 </div>
 
                 {/* Image */}
-                <div className="aspect-square w-full overflow-hidden bg-surface">
-                  <img
+                <div className="aspect-square w-full overflow-hidden bg-surface relative">
+                  <DitherVeil
                     src={profileImg}
-                    alt="Jashwanth Kumar"
-                    className="w-full h-full object-cover object-top grayscale-[15%] group-hover:grayscale-0 transition-all duration-300"
+                    fit="cover"
+                    pattern="floyd"
+                    pixelSize={2}
+                    levels={2}
+                    palette="duotone"
+                    inkColor="#000000"
+                    paperColor="#FFFDF5"
+                    contrast={1.15}
+                    revealRadius={140}
+                    softness={0.55}
+                    linger={1.1}
+                    rimColor="#FFDE00"
+                    rim={0.45}
+                    clickBurst={true}
+                    className="w-full h-full"
                   />
                 </div>
 
-                {/* Bottom Caption Strip */}
-                <div className="px-4 py-2.5 bg-white border-t-[3px] border-black flex items-center justify-between font-mono text-xs font-bold uppercase">
-                  <span>HYDERABAD, IN</span>
-                  <span className="bg-black text-accent px-2 py-0.5">B.TECH CSE</span>
-                </div>
+                
               </div>
             </TiltCard>
           </div>
         </div>
       </section>
 
-      {/* CTA SECTION */}
-      <section className="py-20 bg-accent border-y-[3px] border-black">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
-          <div>
-            <div className="inline-block bg-white border-2 border-black px-3 py-1 font-mono text-xs font-bold uppercase mb-3 shadow-nb-sm">
-              Ready to ship
-            </div>
-            <h2 className="text-4xl md:text-5xl font-display tracking-tight uppercase text-black mb-2">
-              LET'S WORK TOGETHER
-            </h2>
-            <p className="text-black font-medium text-base">
-              Got a project in mind? Let's build something extraordinary.
-            </p>
-          </div>
-          <a
-            href="#contact"
-            className="bg-black text-accent border-[3px] border-black shadow-[6px_6px_0px_0px_#FFFFFF] font-mono font-bold px-8 py-4 text-sm tracking-widest uppercase hover:bg-white hover:text-black hover:shadow-nb-md active:translate-x-1 active:translate-y-1 active:shadow-none transition-all duration-150 flex items-center gap-2 whitespace-nowrap"
-          >
-            Get In Touch <FiArrowRight size={18} />
-          </a>
-        </div>
-      </section>
+      {/* Section Divider: Home → About */}
+      <div className="relative border-y-[3px] border-black bg-accent py-4 overflow-hidden">
+        {/* Subtle diagonal Neo-Brutalist stripe overlay */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 opacity-[0.14] pointer-events-none"
+          style={{
+            backgroundImage:
+              "repeating-linear-gradient(-45deg, #000000 0px, #000000 10px, transparent 10px, transparent 22px)",
+          }}
+        />
+        
+      </div>
     </div>
   );
 }
