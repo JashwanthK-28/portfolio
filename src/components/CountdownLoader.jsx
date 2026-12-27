@@ -220,23 +220,7 @@ export default function CountdownLoader({ onComplete }) {
             {STATUS_MESSAGES[secondsLeft] || "Preparing experience..."}
           </p>
         </div>
-
-        {/* Chunky Linear Progress Bar */}
-        <div className="w-full max-w-md border-[3px] border-black bg-white p-1.5 shadow-nb">
-          <div className="h-4 w-full bg-surface">
-            <div
-              className="h-full bg-accent border-r-[3px] border-black transition-all duration-700 ease-out"
-              style={{ width: `${Math.max(4, progress * 100)}%` }}
-            />
-          </div>
-          <div className="mt-1.5 flex items-center justify-between px-1 font-mono text-[10px] font-bold uppercase text-black">
-            <span>{Math.round(progress * 100)}% LOADED</span>
-            <span>{secondsLeft}S LEFT</span>
-          </div>
-        </div>
       </div>
-
-      
     </div>
   );
 }
