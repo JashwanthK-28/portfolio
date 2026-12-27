@@ -20,6 +20,7 @@ import {
   SiPostman,
 } from "react-icons/si";
 import MarqueeBanner from "../components/MarqueeBanner";
+import InfiniteSpiral from "../components/InfiniteSpiral";
 
 const services = [
   {
@@ -236,29 +237,60 @@ export default function About() {
         </div>
       </section>
 
-      {/* Tech Stack Grid */}
+      {/* Tech Stack InfiniteSpiral */}
       <section className="py-24 max-w-7xl mx-auto px-6">
-        <div className="text-center mb-14">
+        <div className="text-center mb-12">
           <div className="section-tag">Tools & Technologies</div>
           <h2 className="text-4xl md:text-5xl font-display tracking-tight uppercase text-black">
-            MY TECH STACK
+            TECH STACK I USE
           </h2>
+         
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">
-          {techIcons.map((tech) => (
-            <div
-              key={tech.name}
-              className="bg-white border-[3px] border-black shadow-nb p-5 flex flex-col justify-center items-center gap-3 group hover:bg-accent hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-nb-md transition-all duration-150"
-            >
-              <span className="text-3xl group-hover:scale-110 transition-transform duration-150">
-                {tech.icon}
-              </span>
-              <span className="text-xs font-mono font-bold text-black uppercase tracking-wider">
-                {tech.name}
-              </span>
-            </div>
-          ))}
+        <div className="h-[520px] sm:h-[580px] w-full border-[3px] border-black bg-surface nb-dots-bg shadow-nb-lg overflow-hidden relative flex items-center justify-center">
+          <InfiniteSpiral
+            items={techIcons.map((tech, idx) => {
+              const cardBgs = [
+                "bg-white",
+                "bg-accent",
+                "bg-white",
+                "bg-nb-cyan",
+                "bg-white",
+                "bg-nb-lime",
+              ];
+              const bg = cardBgs[idx % cardBgs.length];
+              return {
+                id: tech.name,
+                alt: tech.name,
+                label: tech.name,
+                content: (
+                  <div
+                    className={`w-full h-full ${bg} flex flex-col items-center justify-center gap-2 p-3 select-none`}
+                  >
+                    <span className="text-4xl">{tech.icon}</span>
+                    <span className="font-mono font-bold text-[11px] uppercase tracking-wider text-black">
+                      {tech.name}
+                    </span>
+                  </div>
+                ),
+              };
+            })}
+            speed={0.45}
+            direction="up"
+            animationMode="all"
+            radius={220}
+            cardWidth={128}
+            cardHeight={128}
+            verticalSpacing={54}
+            perspective={1100}
+            cardsPerTurn={7}
+            cardRadius={0}
+            centerScale={1.22}
+            edgeFade={0.28}
+            edgeBlur={2}
+            pauseOnHover={true}
+            className="w-full h-full"
+          />
         </div>
       </section>
     </div>
