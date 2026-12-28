@@ -3,9 +3,12 @@ import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Navbar from "./components/Navbar";
+import ResumeButton from "./components/ResumeButton";
 import Home from "./pages/Home";
-import About from "./pages/About";
+import Experience from "./pages/Experience";
+import Skills from "./pages/Skills";
 import Projects from "./pages/Projects";
+import OffTheClock from "./pages/OffTheClock";
 import Contact from "./pages/Contact";
 import CustomCursor from "./components/CustomCursor";
 import Footer from "./components/Footer";
@@ -62,6 +65,7 @@ function App() {
       {loadingDone && (
         <>
           <Navbar />
+          <ResumeButton />
           <FadeContent
             trigger="mount"
             effect="fade"
@@ -72,12 +76,12 @@ function App() {
             <div id="home">
               <Home />
             </div>
-            <div id="about">
-              <About />
-            </div>
+            <Experience />
+            <Skills />
             <div id="projects">
               <Projects />
             </div>
+            <OffTheClock />
             <div id="contact">
               <Contact />
             </div>

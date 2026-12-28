@@ -137,7 +137,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Section Divider: Home → About */}
+      {/* Section Divider: Home → Projects */}
       <div className="relative border-y-[3px] border-black bg-accent py-4 overflow-hidden">
         {/* Subtle diagonal Neo-Brutalist stripe overlay */}
         <div

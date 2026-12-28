@@ -3,9 +3,7 @@ import { HiMenu, HiX } from "react-icons/hi";
 
 const navLinks = [
   { name: "Home", path: "#home" },
-  { name: "About", path: "#about" },
   { name: "Projects", path: "#projects" },
-  { name: "Contact", path: "#contact" },
 ];
 
 export default function Navbar() {
@@ -42,13 +40,11 @@ export default function Navbar() {
               J
             </span>
           </div>
-          <span className="hidden sm:inline font-mono font-bold text-xs tracking-widest uppercase">
-            BJK.DEV
-          </span>
+          
         </a>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center gap-1.5">
+        <div className="hidden md:flex md:absolute md:left-1/2 md:-translate-x-1/2 items-center gap-1.5">
           {navLinks.map((link) => {
             const isActive = activeSection === link.path;
             return (
@@ -65,24 +61,6 @@ export default function Navbar() {
               </a>
             );
           })}
-        </div>
-
-        {/* Desktop Buttons */}
-        <div className="hidden md:flex items-center gap-2.5">
-          <a
-            href="https://drive.google.com/uc?export=download&id=1idC8BdK_HcUFVfdCfqSsS1ZFiVcZqxz6"
-            target="_blank"
-            rel="noreferrer"
-            className="px-3 py-1.5 font-mono font-bold text-xs uppercase tracking-wider border-2 border-transparent hover:border-black hover:bg-surface transition-all duration-150"
-          >
-            Resume
-          </a>
-          <a
-            href="#contact"
-            className="bg-nb-cyan text-black border-2 border-black shadow-nb-sm px-4 py-1.5 text-xs font-mono font-bold uppercase tracking-wider hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-nb active:translate-x-0.5 active:translate-y-0.5 active:shadow-none transition-all duration-150"
-          >
-            Hire Me
-          </a>
         </div>
 
         {/* Mobile Toggle */}
@@ -114,22 +92,6 @@ export default function Navbar() {
               {link.name}
             </a>
           ))}
-          <div className="w-full h-[3px] bg-black my-1" />
-          <a
-            href="https://drive.google.com/uc?export=download&id=1idC8BdK_HcUFVfdCfqSsS1ZFiVcZqxz6"
-            target="_blank"
-            rel="noreferrer"
-            className="btn-outline justify-center text-center"
-          >
-            Download Resume
-          </a>
-          <a
-            href="#contact"
-            onClick={() => setIsOpen(false)}
-            className="btn-primary justify-center text-center bg-nb-cyan"
-          >
-            Hire Me
-          </a>
         </div>
       </nav>
     </div>

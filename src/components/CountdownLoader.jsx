@@ -6,18 +6,18 @@ import SplitFlapText from "./SplitFlapText";
 const TOTAL_SECONDS = 5;
 
 const FLAP_PHRASES = [
-  "LOADING...  ",
-  "ALMOST THERE",
-  "LAUNCHING!! ",
+  "COMPILING   ",
+  "SHIPPING APP",
+  "DEPLOY READY",
 ];
 
 const STATUS_MESSAGES = {
-  5: "Initializing portfolio workspace...",
-  4: "Waking up React components...",
-  3: "Loading Neo-Brutalist grid...",
-  2: "Polishing FoldText hero...",
-  1: "Ready for takeoff...",
-  0: "Welcome in!",
+  5: "$ npm run build --production",
+  4: "Bundling React modules & assets...",
+  3: "Hydrating components & state...",
+  2: "Passing lint — 0 errors...",
+  1: "Build succeeded. Mounting DOM...",
+  0: "200 OK — ready to explore.",
 };
 
 const TICK_INDICES = Array.from({ length: 12 }, (_, i) => i);
