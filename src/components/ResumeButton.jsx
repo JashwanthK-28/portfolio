@@ -4,7 +4,7 @@ import CircularText from "./CircularText";
 import ClickSpark from "./ClickSpark";
 
 const RESUME_URL =
-  "https://drive.google.com/uc?export=download&id=1idC8BdK_HcUFVfdCfqSsS1ZFiVcZqxz6";
+  "https://drive.google.com/file/d/1nNyOII4vqbu1SWtaMH0UuEcsaSmSbvEx/view?usp=drive_link";
 
 export default function ResumeButton() {
   return (
