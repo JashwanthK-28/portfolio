@@ -71,7 +71,7 @@ export default function Experience() {
     <section
       id="experience"
       ref={rootRef}
-      className="bg-surface border-b-[3px] border-black nb-dots-bg py-24"
+      className="bg-paper border-b-[3px] border-black py-24"
     >
       <div className="max-w-7xl mx-auto px-6">
         {/* Header */}
@@ -121,11 +121,25 @@ export default function Experience() {
                   i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
                 }`}
               >
-                {/* Timeline Dot */}
+                {/* Diamond Checkpoint */}
                 <span
                   aria-hidden="true"
-                  className={`exp-dot absolute left-[15px] md:left-1/2 top-7 h-5 w-5 -translate-x-1/2 rotate-45 border-[3px] border-black ${item.badgeBg} z-10`}
-                />
+                  className="absolute left-[15px] md:left-1/2 top-6 -translate-x-1/2 z-10"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    className="exp-dot block"
+                  >
+                    <polygon
+                      points="12,1.5 22.5,12 12,22.5 1.5,12"
+                      fill={"#FFDE00"}
+                      stroke="#000000"
+                      strokeWidth="3"
+                    />
+                  </svg>
+                </span>
 
                 {/* Card */}
                 <div
@@ -168,21 +182,23 @@ export default function Experience() {
                       ))}
                     </ul>
 
-                    <div className="flex flex-wrap items-center gap-2 border-t-2 border-black pt-3">
-                      <span className="font-mono text-[10px] font-bold uppercase tracking-widest text-neutral-600 mr-1">
-                        Tech:
-                      </span>
-                      {item.tech.map((t) => (
-                        <span
-                          key={t}
-                          className={`border-2 border-black bg-paper px-2.5 py-0.5 font-mono text-xs font-bold text-black ${
-                            item.isPlaceholder ? "border-dashed text-neutral-600" : ""
-                          }`}
-                        >
-                          {t}
+                    {item.tech?.length > 0 && (
+                      <div className="flex flex-wrap items-center gap-2 border-t-2 border-black pt-3">
+                        <span className="font-mono text-[10px] font-bold uppercase tracking-widest text-neutral-600 mr-1">
+                          Tech:
                         </span>
-                      ))}
-                    </div>
+                        {item.tech.map((t) => (
+                          <span
+                            key={t}
+                            className={`border-2 border-black bg-paper px-2.5 py-0.5 font-mono text-xs font-bold text-black ${
+                              item.isPlaceholder ? "border-dashed text-neutral-600" : ""
+                            }`}
+                          >
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </article>
                 </div>
 

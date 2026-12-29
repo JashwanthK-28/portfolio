@@ -1,4 +1,4 @@
-import profileImg from "../assets/profile.jpeg";
+import profileImg from "../assets/profile.png";
 import { FiArrowRight, FiTerminal } from "react-icons/fi";
 import TiltCard from "../components/TiltCard";
 import FoldText from "../components/FoldText";
@@ -9,12 +9,6 @@ export default function Home() {
     <div className="min-h-screen bg-paper">
       {/* HERO */}
       <section className="min-h-screen relative flex flex-col justify-center overflow-hidden nb-grid-bg">
-        {/* Geometric Neo-Brutalist Background Accents */}
-        <div className="absolute inset-0 pointer-events-none overflow-hidden">
-          <div className="hidden lg:block absolute top-28 right-12 w-24 h-24 bg-nb-coral border-[3px] border-black shadow-nb rotate-12 opacity-90" />
-          <div className="hidden lg:block absolute bottom-28 left-10 w-16 h-16 bg-nb-cyan border-[3px] border-black shadow-nb -rotate-6" />
-        </div>
-
         <div className="max-w-7xl mx-auto px-6 pt-32 pb-20 grid lg:grid-cols-2 gap-12 items-center relative z-10 w-full">
           {/* Left Content */}
           <div className="flex flex-col gap-6 items-start">
@@ -137,19 +131,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Section Divider: Home → Projects */}
-      <div className="relative border-y-[3px] border-black bg-accent py-4 overflow-hidden">
-        {/* Subtle diagonal Neo-Brutalist stripe overlay */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 opacity-[0.14] pointer-events-none"
-          style={{
-            backgroundImage:
-              "repeating-linear-gradient(-45deg, #000000 0px, #000000 10px, transparent 10px, transparent 22px)",
-          }}
-        />
-        
-      </div>
+      {/* Section Divider: Home → Experience */}
+      <div className="w-full h-[3px] bg-black" />
     </div>
   );
 }

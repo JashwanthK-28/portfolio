@@ -55,14 +55,6 @@ export const MOVIES = [
   },
 ];
 
-/**
- * Add your official Spotify or YouTube track URL in `embedUrl` below.
- * Supported formats:
- *  - YouTube: https://www.youtube.com/watch?v=VIDEO_ID or https://youtu.be/VIDEO_ID
- *    (Plays AUDIO ONLY in a hidden player — no video is shown.)
- *  - Spotify: https://open.spotify.com/track/TRACK_ID
- *    (Renders Spotify's compact audio-only bar.)
- */
 export const TRACKS = [
   {
     id: "aari-aari",
@@ -70,8 +62,7 @@ export const TRACKS = [
     subtitle: "Dhurandhar: The Revenge",
     labelBg: "#FFDE00",
     labelText: "#000000",
-    // TODO: Paste the official Spotify or YouTube URL for "Aari Aari" here:
-    embedUrl: "",
+    embedUrl: "https://music.youtube.com/watch?v=f0i95p5l67Y",
   },
   {
     id: "mila-mila",
@@ -79,7 +70,14 @@ export const TRACKS = [
     subtitle: "",
     labelBg: "#00E5FF",
     labelText: "#000000",
-    // TODO: Paste the official Spotify or YouTube URL for "Mila Mila" here:
-    embedUrl: "",
+    embedUrl: "https://music.youtube.com/watch?v=_V0qyFd0sL8",
   },
+  {
+    id: "they-dont-care-about-us",
+    title: "They Don't Care About Us",
+    subtitle: "Michael Jackson",
+    labelBg: "#FF5E5B",
+    labelText: "#000000",
+    embedUrl:"https://music.youtube.com/watch?v=-_OPJ2d86kE",
+  }
 ];

@@ -13,13 +13,11 @@ const socials = [
     icon: <FiGithub size={20} />,
     label: "GitHub",
     href: "https://github.com/JashwanthK-28/",
-    username: "@JashwanthK-28",
   },
   {
     icon: <FiLinkedin size={20} />,
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/jashwanth-kumar-bolla-a87839317/",
-    username: "Jashwanth Kumar Bolla",
+    href: "https://www.linkedin.com/in/jashwanthkumar-bolla/",
   },
 ];
 
@@ -277,28 +275,6 @@ export default function Contact() {
         </div>
       </section>
 
-      {/* Location decorative section */}
-      <section className="py-16 bg-surface border-t-[3px] border-black nb-dots-bg">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="nb-card p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-display tracking-tight uppercase text-black mb-1">
-                BASED IN{" "}
-                <span className="bg-nb-cyan px-2 border-2 border-black">
-                  INDIA
-                </span>
-              </h2>
-              <p className="text-neutral-700 font-medium text-sm">
-                Open to remote work worldwide
-              </p>
-            </div>
-            <div className="bg-black text-accent px-4 py-3 font-mono text-xs font-bold text-center md:text-right border-2 border-black">
-              <div>20.5937° N, 78.9629° E</div>
-              <div className="text-white mt-1">UTC+5:30</div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
+     </div>
   );
 }

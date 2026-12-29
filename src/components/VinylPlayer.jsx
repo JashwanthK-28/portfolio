@@ -447,29 +447,8 @@ export default function VinylPlayer({ reducedMotion = false }) {
           </div>
         </div>
 
-        {/* Right: Equaliser + Track Pills + Mute */}
-        <div className="flex flex-wrap items-center justify-between lg:justify-end gap-2 shrink-0">
-          {/* Track Switch Pills */}
-          <div className="flex items-center gap-1.5">
-            {TRACKS.map((track, idx) => {
-              const isSelected = idx === selectedIndex;
-              return (
-                <button
-                  key={track.id}
-                  type="button"
-                  onClick={() => handleSelectTrack(idx)}
-                  className={`rounded-full border-2 border-black px-3 py-1 font-mono text-[10px] font-bold uppercase whitespace-nowrap transition-all ${
-                    isSelected
-                      ? "bg-accent text-black shadow-nb-sm"
-                      : "bg-paper text-black hover:bg-surface"
-                  }`}
-                >
-                  {track.title}
-                </button>
-              );
-            })}
-          </div>
-
+        {/* Right: Equaliser + Mute */}
+        <div className="flex flex-wrap items-center justify-end gap-2 shrink-0">
           {/* Equaliser */}
           <div
             aria-hidden="true"

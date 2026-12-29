@@ -8,7 +8,6 @@ import {
   SiNodedotjs,
   SiPython,
   SiReact,
-  SiStripe,
 } from "react-icons/si";
 import InfiniteSpiral from "../components/InfiniteSpiral";
 
@@ -21,7 +20,6 @@ const TECH_LOGOS = [
   { node: <SiNodedotjs className="text-[#16A34A]" />, title: "Node.js" },
   { node: <SiExpress className="text-black" />, title: "Express" },
   { node: <SiMongodb className="text-[#15803D]" />, title: "MongoDB" },
-  { node: <SiStripe className="text-[#635BFF]" />, title: "Stripe" },
   { node: <SiClerk className="text-[#6C47FF]" />, title: "Clerk" },
 ];
 

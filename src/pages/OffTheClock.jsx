@@ -90,7 +90,7 @@ export default function OffTheClock() {
     <section
       id="off-the-clock"
       ref={rootRef}
-      className="bg-surface border-t-[3px] border-black nb-dots-bg py-14 sm:py-16"
+      className="bg-surface border-y-[3px] border-black nb-dots-bg py-14 sm:py-16"
     >
       <div className="max-w-7xl mx-auto px-6">
         {/* Header */}
@@ -138,7 +138,6 @@ export default function OffTheClock() {
                       src={movie.image}
                       alt={movie.title}
                       loading="lazy"
-                      draggable={false}
                       className="h-full w-full object-cover"
                     />
                   </div>
